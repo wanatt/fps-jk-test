@@ -1,0 +1,60 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Delivery/
+/QA/
+/QA_Unzip/
+/_PreSyncBackup*/
+
+# Visual Studio / Rider / IDE caches
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta / crash / log files
+sysinfo.txt
+*.log
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Restricted third-party raw 3D tree assets (BlenderKit Royalty-Free - compiled in Release build only)
+Assets/CampusArt/Willow/Dense.asset*
+Assets/CampusArt/Willow/Dense0.*
+Assets/CampusArt/Willow/Dense1.*
+Assets/CampusArt/Willow/Maps/Dense*
+Assets/CampusArt/Willow/Osmanthus.asset*
+Assets/CampusArt/Willow/Osmanthus0.*
+Assets/CampusArt/Willow/Maps/Osmanthus*
+Assets/CampusArt/Willow/Willow.asset*
+Assets/CampusArt/Willow/Willow0.*
+Assets/CampusArt/Willow/Willow1.*
+Assets/CampusArt/Willow/Willow2.*
+Assets/CampusArt/Willow/Maps/Willow*

@@ -1,0 +1,245 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 2
+    m_PVRDenoiserTypeIndirect: 2
+    m_PVRDenoiserTypeAO: 2
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &1583584413
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1583584415}
+  - component: {fileID: 1583584414}
+  - component: {fileID: 1583584416}
+  - component: {fileID: 1583584417}
+  m_Layer: 0
+  m_Name: "AirRail \xB7 Campus"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1583584414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1583584413}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cee1055734d44b547be39b7f94fc9db6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AirRail
+--- !u!114 &1583584416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1583584413}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76935f647fc9431b8c61ab26bf7a7d87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CampusAfternoon
+  sky: {fileID: 2100000, guid: 38cdec87e6b5b0e47b15367c0258e867, type: 2}
+  water: {fileID: 2100000, guid: 3a38488cdb5abd2499239087aee86866, type: 2}
+  glass: {fileID: 2100000, guid: e04f4328d99df0b49badfd3104d1753c, type: 2}
+  plants:
+  - mesh: {fileID: 4300000, guid: e489a3ce6247d624cae4ad8e0ba00598, type: 2}
+    surfaces:
+    - {fileID: 2100000, guid: a5e533522deb4ff4eb56877fd5c7852f, type: 2}
+    - {fileID: 2100000, guid: 4c27332552511214fbe3f3a60b3819dd, type: 2}
+  - mesh: {fileID: 4300000, guid: 1be91f71d1d239c4380969c900783943, type: 2}
+    surfaces:
+    - {fileID: 2100000, guid: abfec0e5a591033488a6919ccabe244c, type: 2}
+    - {fileID: 2100000, guid: 3875683dc63e52143b73996d0c8591e5, type: 2}
+  - mesh: {fileID: 4300000, guid: e63e50e4e36246c46a3e99bb34db2bd3, type: 2}
+    surfaces:
+    - {fileID: 2100000, guid: 5cd0f96e5d2ed454fbc0b4e3c80b8ec7, type: 2}
+    - {fileID: 2100000, guid: 9cf3224b4992cff45a859fb35f7aecc8, type: 2}
+  - mesh: {fileID: 4300000, guid: 13cb358033162f14987d87b7e4487d3f, type: 2}
+    surfaces:
+    - {fileID: 2100000, guid: eb98625d5a7cf8b4296854875b2fba4d, type: 2}
+    - {fileID: 2100000, guid: e047c1b993a21e34d8a0442c28c2f8eb, type: 2}
+    - {fileID: 2100000, guid: 1b223600109df034685ae50d8a384b0f, type: 2}
+    - {fileID: 2100000, guid: 95af70f7603a4ca4ca72c7053c9d34d0, type: 2}
+    - {fileID: 2100000, guid: 2658b0152c82d7742a692729e101bd0f, type: 2}
+  - mesh: {fileID: 4300000, guid: 87231b65980faba4d860765b25ef1ac3, type: 2}
+    surfaces:
+    - {fileID: 2100000, guid: 9fcdfc8ee24e4e54d90614c5c80e0242, type: 2}
+    - {fileID: 2100000, guid: 76a407ab46f838245a887b355e09cb1d, type: 2}
+  - mesh: {fileID: 4300000, guid: cde046a736ac37d479a4858b081f3043, type: 2}
+    surfaces:
+    - {fileID: 2100000, guid: 1adb269dda33c614fb7618a73d877aec, type: 2}
+  - mesh: {fileID: 4300000, guid: 7aa7808091e893b49ac3e6d3213eda3a, type: 2}
+    surfaces:
+    - {fileID: 2100000, guid: cc3370fd4f5961246b8d372062a10e0c, type: 2}
+    - {fileID: 2100000, guid: 88ec5c6b6f64dfe4c8badd36f70aa5d9, type: 2}
+    - {fileID: 2100000, guid: 3befdbcbb97025b4c972999e18a3a19f, type: 2}
+  - mesh: {fileID: 4300000, guid: f37daf35452fef142b8c8fffe2284986, type: 2}
+    surfaces:
+    - {fileID: 2100000, guid: e5a05f371d37c0b498b5ef7a513cb988, type: 2}
+    - {fileID: 2100000, guid: 9c6bd785fcb4fd0458234bb19728f147, type: 2}
+  - mesh: {fileID: 4300000, guid: 58416dd874b899b42919d3abd37eca5e, type: 2}
+    surfaces:
+    - {fileID: 2100000, guid: fd1222c67f8d3cb448dd2c0782655fcb, type: 2}
+    - {fileID: 2100000, guid: fc01ee3ab696aa44393c42105e30d613, type: 2}
+    - {fileID: 2100000, guid: b6fa86cd0a5a46b4abd8c3e3dd277bfe, type: 2}
+--- !u!114 &1583584417
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1583584413}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+  m_IsGlobal: 1
+  priority: 15
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 11400000, guid: f908cb8aef0215145bc4edbff50f02f2, type: 2}
+--- !u!4 &1583584415
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1583584413}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1583584415}
